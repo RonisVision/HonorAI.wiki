@@ -1,3 +1,1 @@
-HEHE
-test
-123
+**Getting started**
