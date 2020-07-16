@@ -1,3 +1,3 @@
-**Getting started**
+#**Getting started**
 
 Creating your first character
