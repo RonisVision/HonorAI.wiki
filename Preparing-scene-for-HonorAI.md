@@ -1,4 +1,4 @@
-HonorAI require basic scene setup in order to work. 
+HonorAI require some basic scene setup. 
 
 ## 1. Bake Unity navmesh
 First of all we will need to bake navmesh so our characters can move and navigate on scene. Refer to this [page](https://docs.unity3d.com/Manual/nav-BuildingNavMesh.html) on how to do it.
