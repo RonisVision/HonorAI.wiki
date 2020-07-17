@@ -1,6 +1,6 @@
 Welcome to the HonorAI wiki!
 
-## HonorAI Wiki
+# HonorAI Wiki
 
 
 ![](https://i.imgur.com/rX4AWql.png)
