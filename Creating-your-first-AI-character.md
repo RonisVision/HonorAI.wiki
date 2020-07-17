@@ -14,6 +14,10 @@ Most of other fields are optional and described in more details HERE(todo link t
 Press 'Create' button. This will create your new character with all necessary components in front of your scene view.
 
 ## Step 5
+Wizard will try to find transform with 'head' in name and assign it automatically to 'Head Transform' field in Character component.
+If for some reason it's not set automatically, go ahead and assign head transform of your character to this field.
+
+## Step 5
 Now we need to assign animations. Select 'Animation' tab on your character component and unfold movement animations. 
 If you want to use root motion, all of those will be necessary for character to move properly. Assign all appropriate animation clips to 'Clip' field for each animation type. Do the same for 'Dying animations' and 'Attacking animations'. 
 
