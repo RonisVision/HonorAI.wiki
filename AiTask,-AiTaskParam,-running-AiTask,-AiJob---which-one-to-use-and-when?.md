@@ -1,6 +1,6 @@
 There are number of ways to make your AI do stuff, so lets discuss what each one does, and when to use them.
 
-AiTask - base class for all tasks of your AI. It's essentialy class that execute some code.
+# AiTask - base class for all tasks of your AI. It's essentialy class that execute some code.
 
 AiTaskParam - it differs from basic task in that it have generic type, and operates on array of objects of that type. 
 It have GetBest method that evaluates array of parameters you have to provide using ScorerParams, which are also generic type. Those scorers must have matching type for AiTaskParam generic type, and that way you can use different scorers to differently score each element of mentioned array of parameters.
