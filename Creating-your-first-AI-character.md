@@ -1,5 +1,3 @@
-This tutorial is meant to explain only necessary steps for creating your first working AI character.
-
 ## Step 1
 Open character creation wizard by selecting from Unity's top toolbar RVHonorAI -> Open character creation wizard.
 
