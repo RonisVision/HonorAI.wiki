@@ -1,4 +1,4 @@
-## There are number of ways to make your AI do stuff, so lets discuss what each one does, and when to use them.
+## There are number of ways to make your AI do stuff using ai graphs, here we discuss what each one does, and when to use them.
 
 **AiTask** - base class for all tasks of your AI. It's essentialy class that execute some code.
 
@@ -10,13 +10,13 @@ Running task differs from basic task in that basic task don't stop execution of 
 while running task allows for writing code that will execute across many frames, and will stop execution of graph until it is finished. 
 AiTaskParams can also be running task.
 
-**AiJob **- You can think of it as running task, but one that does not block execution of graph, it will just start and run for some time, while graph will immediately continue further execution. If task execution will overlap(ai job still running when graph will try to start it) it will be ignored.
+**AiJob** - You can think of it as running task, but one that does not block execution of graph, it will just start and run for some time, while graph will immediately continue further execution. If task execution will overlap(ai job still running when graph will try to start it) it will be ignored.
 
 ## Use cases
-**AiTask **can be treated as normal C# method call, you will use it for simple actions like setting some value, changing ai state etc.
+**AiTask** can be treated as normal C# method call, you will use it for simple actions like setting some value, changing ai state etc.
 
-**AiTaskParams **is most commonly useful for movement - it will score many positions and move to highest scored ones, generally selecting 'best' parameters of out many and doing some action related to it.
+**AiTaskParams** is most commonly useful for movement - it will score many positions and move to highest scored ones, generally selecting 'best' parameters of out many and doing some action related to it.
 
 **Running AiTask** is very useful is two cases when you want ai to do something that cannot be interrupted by other ai stuff and you know it takes some time to do, for example playing some animation that shouldn't be interrupted by any other ai action. Second case is load balancing(spreading across multiple frames) heavier AiTasks, like scanning many positions using Physx queries.
 
-**AiJob **can be used as something to do something in 'background' or some action that take some time but does not interfere with any other actions your ai may do. It can also be used as kind of 'state' for ai - for example fleeing behaviour, considering that SmartAi graphs are by design stateless and always evaluated from the beginning, doing this by AiJob makes doing such behaviour much easier and convenient, because we don't have to use any global variables like GraphVariables or implement them on context to store state or in global context meaningless variables like fleeing time.
+**AiJob** can be used as something to do something in 'background' or some action that take some time but does not interfere with any other actions your ai may do. It can also be used as kind of 'state' for ai - for example fleeing behaviour, considering that SmartAi graphs are by design stateless and always evaluated from the beginning, doing this by AiJob makes doing such behaviour much easier and convenient, because we don't have to use any global variables like GraphVariables or implement them on context to store state or in global context meaningless variables like fleeing time.
