@@ -7,7 +7,7 @@ It have GetBest method that evaluates array of parameters you have to provide us
 
 **Running AiTask** - this is not actual type, every AiTask can be running task by returning true in overriden IsRunningTask property.
 Running task differs from basic task in that basic task don't stop execution of graph in any way and is executed immediately, just like normal C# method;
-while running task allows for writing code that will execute across many frames, and will stop execution of graph until it is finished. 
+while running task allows for writing code that will execute across many frames, and will stop execution of graph until it is finished - this is also important difference between AiJob and running AiTask - AiJob doesn't stop execution of graph.
 AiTaskParams can also be running task.
 
 **AiJob** - You can think of it as running task, but one that does not block execution of graph, it will just start and run for some time, while graph will immediately continue further execution. If task execution will overlap(ai job still running when graph will try to start it) it will be ignored.
